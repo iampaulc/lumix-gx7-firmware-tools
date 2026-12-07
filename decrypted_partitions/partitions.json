@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "name": "program",
+    "fileOffsetHex": "0x600",
+    "size": 9437184,
+    "flashAddrHex": "0x00000000",
+    "file": "00_program.bin",
+    "flags": 3,
+    "encrypted": true,
+    "digestHex": "ed7e3bd225b1bf33db0dbfcdc87ecebf2a4677ccd50ebce2b82b17ea4e00031d",
+    "ivHex": "042160a720c73bfcc63f3d30f4764baa"
+  },
+  {
+    "index": 1,
+    "name": "guires",
+    "fileOffsetHex": "0x900600",
+    "size": 11534336,
+    "flashAddrHex": "0x00900000",
+    "file": "01_guires.bin",
+    "flags": 3,
+    "encrypted": true,
+    "digestHex": "5cf0fb5e227d88a21fbb01153be06debc00328cfab0260bd2a2920dd56ba6b1d",
+    "ivHex": "321b28529b101b194ca6439ebd0667de"
+  },
+  {
+    "index": 2,
+    "name": "program2",
+    "fileOffsetHex": "0x1400600",
+    "size": 3538944,
+    "flashAddrHex": "0x01400000",
+    "file": "02_program2.bin",
+    "flags": 3,
+    "encrypted": true,
+    "digestHex": "d69dc54509e350e5dd2df8b2b2a222bf438ee7241f10ab474a41968241c95d1f",
+    "ivHex": "178bb406de454408f7cf776e8d0cf508"
+  },
+  {
+    "index": 3,
+    "name": "armcode",
+    "fileOffsetHex": "0x1760600",
+    "size": 3407872,
+    "flashAddrHex": "0x01760000",
+    "file": "03_armcode.bin",
+    "flags": 3,
+    "encrypted": true,
+    "digestHex": "0aefa8309663364c481e81c314380722efdd4f9c5f10782e35d03aadb2cc4c98",
+    "ivHex": "d354d265c4e24fdada22f436f9aab7e9"
+  },
+  {
+    "index": 4,
+    "name": "other",
+    "fileOffsetHex": "0x1aa0600",
+    "size": 3670016,
+    "flashAddrHex": "0x01b40000",
+    "file": "04_other.bin",
+    "flags": 3,
+    "encrypted": true,
+    "digestHex": "a2368124c44360d805968200249bd0f20172748a4b410ab6c2ae7454b2b07454",
+    "ivHex": "184d96355452571e951ba34bc5c3f358"
+  },
+  {
+    "index": 5,
+    "name": "eep",
+    "fileOffsetHex": "0x1e20600",
+    "size": 393216,
+    "flashAddrHex": "0x01fa0000",
+    "file": "05_eep.bin",
+    "flags": 3,
+    "encrypted": true,
+    "digestHex": "18afd80575e6e294f85221fd6438b50a25938fff9f4a2792bfbbbf750df75bf8",
+    "ivHex": "e12037413f7d264f07aeb6f3f7af58a4"
+  }
+]
